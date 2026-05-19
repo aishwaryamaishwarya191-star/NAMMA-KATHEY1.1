@@ -26,9 +26,9 @@ fun DistrictListScreen(
     onProfileClick: () -> Unit
 ) {
     val districts = if (isEnglish) {
-        heroes.map { it.districtEn }.distinct()
+        heroes.map { it.districtEn }.distinct().sorted()
     } else {
-        heroes.map { it.districtKn }.distinct()
+        heroes.map { it.districtKn }.distinct().sorted()
     }
 
     Scaffold(

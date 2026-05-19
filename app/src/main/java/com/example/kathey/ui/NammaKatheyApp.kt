@@ -20,70 +20,72 @@ fun NammaKatheyApp() {
     var isEnglish by remember { mutableStateOf(true) }
     val earnedBadges by repository.earnedBadges.collectAsState(initial = emptySet())
 
-    Scaffold { innerPadding ->
-        NavHost(
-            navController = navController,
-            startDestination = "districts",
-            modifier = Modifier.padding(innerPadding)
-        ) {
-            composable("districts") {
-                DistrictListScreen(
-                    heroes = appData.heroes,
+    NavHost(
+        navController = navController,
+        startDestination = "districts"
+    ) {
+        composable("districts") {
+            DistrictListScreen(
+                heroes = appData.heroes,
+                isEnglish = isEnglish,
+                onLanguageToggle = { isEnglish = !isEnglish },
+                onDistrictClick = { district ->
+                    navController.navigate("heroes/$district")
+                },
+                onProfileClick = { navController.navigate("profile") }
+            )
+        }
+        composable("heroes/{district}") { backStackEntry ->
+            val district = backStackEntry.arguments?.getString("district") ?: ""
+            HeroListScreen(
+                district = district,
+                heroes = appData.heroes.filter { it.districtEn == district || it.districtKn == district },
+                isEnglish = isEnglish,
+                onHeroClick = { heroId ->
+                    navController.navigate("story/$heroId")
+                },
+                onBack = { navController.popBackStack() }
+            )
+        }
+        composable("story/{heroId}") { backStackEntry ->
+            val heroId = backStackEntry.arguments?.getString("heroId") ?: ""
+            val hero = appData.heroes.find { it.id == heroId }
+            if (hero != null) {
+                StoryScreen(
+                    hero = hero,
                     isEnglish = isEnglish,
-                    onLanguageToggle = { isEnglish = !isEnglish },
-                    onDistrictClick = { district ->
-                        navController.navigate("heroes/$district")
+                    onBack = { navController.popBackStack() },
+                    onQuizStart = { 
+                        navController.navigate("quiz/$heroId")
+                    }
+                )
+            } else {
+                androidx.compose.material3.Text("Hero not found: $heroId")
+            }
+        }
+        composable("quiz/{heroId}") { backStackEntry ->
+            val heroId = backStackEntry.arguments?.getString("heroId") ?: ""
+            val hero = appData.heroes.find { it.id == heroId }
+            if (hero != null) {
+                QuizScreen(
+                    hero = hero,
+                    isEnglish = isEnglish,
+                    onQuizComplete = {
+                        navController.popBackStack("districts", inclusive = false)
                     },
-                    onProfileClick = { navController.navigate("profile") }
+                    repository = repository
                 )
+            } else {
+                androidx.compose.material3.Text("Quiz not found: $heroId")
             }
-            composable("heroes/{district}") { backStackEntry ->
-                val district = backStackEntry.arguments?.getString("district") ?: ""
-                HeroListScreen(
-                    district = district,
-                    heroes = appData.heroes.filter { it.districtEn == district || it.districtKn == district },
-                    isEnglish = isEnglish,
-                    onHeroClick = { heroId ->
-                        navController.navigate("story/$heroId")
-                    },
-                    onBack = { navController.popBackStack() }
-                )
-            }
-            composable("story/{heroId}") { backStackEntry ->
-                val heroId = backStackEntry.arguments?.getString("heroId") ?: ""
-                val hero = appData.heroes.find { it.id == heroId }
-                if (hero != null) {
-                    StoryScreen(
-                        hero = hero,
-                        isEnglish = isEnglish,
-                        onBack = { navController.popBackStack() },
-                        onQuizStart = { navController.navigate("quiz/$heroId") }
-                    )
-                }
-            }
-            composable("quiz/{heroId}") { backStackEntry ->
-                val heroId = backStackEntry.arguments?.getString("heroId") ?: ""
-                val hero = appData.heroes.find { it.id == heroId }
-                if (hero != null) {
-                    QuizScreen(
-                        hero = hero,
-                        isEnglish = isEnglish,
-                        onQuizComplete = {
-                            // Badge is saved in QuizScreen logic or passed here
-                            navController.popBackStack("districts", inclusive = false)
-                        },
-                        repository = repository
-                    )
-                }
-            }
-            composable("profile") {
-                ProfileScreen(
-                    earnedBadges = earnedBadges,
-                    allHeroes = appData.heroes,
-                    isEnglish = isEnglish,
-                    onBack = { navController.popBackStack() }
-                )
-            }
+        }
+        composable("profile") {
+            ProfileScreen(
+                earnedBadges = earnedBadges,
+                allHeroes = appData.heroes,
+                isEnglish = isEnglish,
+                onBack = { navController.popBackStack() }
+            )
         }
     }
 }

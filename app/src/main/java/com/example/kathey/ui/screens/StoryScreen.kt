@@ -1,6 +1,9 @@
 package com.example.kathey.ui.screens
 
+import android.content.Intent
+import android.net.Uri
 import android.speech.tts.TextToSpeech
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.pager.HorizontalPager
 import androidx.compose.foundation.pager.rememberPagerState
@@ -15,6 +18,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import com.example.kathey.models.Hero
+import kotlinx.coroutines.launch
 import java.util.*
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -74,7 +78,8 @@ fun StoryScreen(
                 state = pagerState,
                 modifier = Modifier
                     .weight(1f)
-                    .fillMaxWidth()
+                    .fillMaxWidth(),
+                userScrollEnabled = true
             ) { page ->
                 Column(
                     modifier = Modifier
@@ -95,36 +100,83 @@ fun StoryScreen(
                     
                     Spacer(modifier = Modifier.height(24.dp))
 
+                    // Story Text
                     Text(
                         text = storyPages[page],
                         style = MaterialTheme.typography.headlineMedium,
-                        textAlign = TextAlign.Center
+                        textAlign = TextAlign.Center,
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(top = 16.dp)
                     )
                 }
             }
-            
-            if (pagerState.currentPage == storyPages.size - 1) {
-                Button(
-                    onClick = onQuizStart,
-                    modifier = Modifier
-                        .align(Alignment.CenterHorizontally)
-                        .padding(16.dp)
-                ) {
-                    Text(if (isEnglish) "Take Quiz" else "ರಸಪ್ರಶ್ನೆ ಪ್ರಾರಂಭಿಸಿ")
+
+            // Navigation Buttons
+            Row(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(16.dp),
+                horizontalArrangement = Arrangement.SpaceBetween,
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                val scope = rememberCoroutineScope()
+
+                // Previous Button
+                if (pagerState.currentPage > 0) {
+                    Button(onClick = {
+                        scope.launch { pagerState.animateScrollToPage(pagerState.currentPage - 1) }
+                    }) {
+                        Text(if (isEnglish) "Previous" else "ಹಿಂದಿನ")
+                    }
+                } else {
+                    Spacer(modifier = Modifier.width(100.dp))
+                }
+
+                // Page Indicator
+                Text(
+                    text = "${pagerState.currentPage + 1} / ${storyPages.size}",
+                    style = MaterialTheme.typography.bodyLarge
+                )
+
+                // Next or Quiz Button
+                if (pagerState.currentPage < storyPages.size - 1) {
+                    Button(
+                        onClick = {
+                            scope.launch {
+                                pagerState.animateScrollToPage(pagerState.currentPage + 1)
+                            }
+                        },
+                        modifier = Modifier.widthIn(min = 100.dp)
+                    ) {
+                        Text(if (isEnglish) "Next" else "ಮುಂದಿನ")
+                    }
+                } else {
+                    Button(
+                        onClick = {
+                            onQuizStart()
+                        },
+                        modifier = Modifier.widthIn(min = 100.dp),
+                        colors = ButtonDefaults.buttonColors(containerColor = MaterialTheme.colorScheme.primary)
+                    ) {
+                        Text(if (isEnglish) "Take Quiz" else "ರಸಪ್ರಶ್ನೆ")
+                    }
                 }
             }
             
             Text(
-                text = "${pagerState.currentPage + 1} / ${storyPages.size}",
+                text = if (isEnglish) "📍 View Memorial: ${hero.statueLocation}" else "📍 ಸ್ಮಾರಕ ವೀಕ್ಷಿಸಿ: ${hero.statueLocation}",
                 modifier = Modifier
-                    .align(Alignment.CenterHorizontally)
-                    .padding(8.dp)
-            )
-            
-            Text(
-                text = if (isEnglish) "Location: ${hero.statueLocation}" else "ಸ್ಥಳ: ${hero.statueLocation}",
-                modifier = Modifier.padding(16.dp),
-                style = MaterialTheme.typography.bodySmall
+                    .padding(horizontal = 16.dp)
+                    .padding(bottom = 16.dp)
+                    .clickable {
+                        val gmmIntentUri = Uri.parse("geo:0,0?q=${hero.statueLocation}")
+                        val mapIntent = Intent(Intent.ACTION_VIEW, gmmIntentUri)
+                        mapIntent.setPackage("com.google.android.apps.maps")
+                        context.startActivity(mapIntent)
+                    },
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.primary
             )
         }
     }

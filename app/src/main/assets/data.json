@@ -2,59 +2,871 @@
   "heroes": [
     {
       "id": "1",
-      "nameEn": "Sangolli Rayanna",
-      "nameKn": "ಸಂಗೊಳ್ಳಿ ರಾಯಣ್ಣ",
-      "districtEn": "Belagavi",
-      "districtKn": "ಬೆಳಗಾವಿ",
+      "nameEn": "Basavanna",
+      "nameKn": "ಬಸವಣ್ಣ",
+      "districtEn": "Bagalkot",
+      "districtKn": "ಬಾಗಲಕೋಟೆ",
       "storyEn": [
-        "Sangolli Rayanna was a prominent warrior and freedom fighter from Karnataka.",
-        "He was the army chief of the Kingdom of Kittur ruled at the time by Rani Chennamma.",
-        "He fought the British East India Company until his death."
+        "Basavanna was a great social reformer and poet from the Bagalkot region.",
+        "He taught that 'Work is Worship' and fought against social inequality.",
+        "He established the Anubhava Mantapa, where everyone could share their thoughts."
       ],
       "storyKn": [
-        "ಸಂಗೊಳ್ಳಿ ರಾಯಣ್ಣ ಕರ್ನಾಟಕದ ಪ್ರಮುಖ ಯೋಧ ಮತ್ತು ಸ್ವಾತಂತ್ರ್ಯ ಹೋರಾಟಗಾರರಾಗಿದ್ದರು.",
-        "ಅವರು ಅಂದಿನ ರಾಣಿ ಚೆನ್ನಮ್ಮ ಆಳುತ್ತಿದ್ದ ಕಿತ್ತೂರು ಸಂಸ್ಥಾನದ ಸೈನ್ಯದ ಮುಖ್ಯಸ್ಥರಾಗಿದ್ದರು.",
-        "ಅವರು ತಮ್ಮ ಸಾವಿನವರೆಗೂ ಬ್ರಿಟಿಷ್ ಈಸ್ಟ್ ಇಂಡಿಯಾ ಕಂಪನಿಯ ವಿರುದ್ಧ ಹೋರಾಡಿದರು."
+        "ಬಸವಣ್ಣನವರು ಬಾಗಲಕೋಟೆ ಭಾಗದ ಮಹಾನ್ ಸಮಾಜ ಸುಧಾರಕರು ಮತ್ತು ಕವಿಗಳು.",
+        "ಅವರು 'ಕಾಯಕವೇ ಕೈಲಾಸ' ಎಂದು ಬೋಧಿಸಿದರು ಮತ್ತು ಸಾಮಾಜಿಕ ಅಸಮಾನತೆಯ ವಿರುದ್ಧ ಹೋರಾಡಿದರು.",
+        "ಅವರು ಅನುಭವ ಮಂಟಪವನ್ನು ಸ್ಥಾಪಿಸಿದರು, ಅಲ್ಲಿ ಎಲ್ಲರೂ ತಮ್ಮ ಆಲೋಚನೆಗಳನ್ನು ಹಂಚಿಕೊಳ್ಳಬಹುದಿತ್ತು."
       ],
-      "imageResName": "rayanna",
-      "statueLocation": "Nandagad, Belagavi",
+      "imageResName": "basavanna",
+      "statueLocation": "Kudalasangama, Bagalkot",
       "quiz": [
         {
-          "questionEn": "Which kingdom did Sangolli Rayanna serve?",
-          "questionKn": "ಸಂಗೊಳ್ಳಿ ರಾಯಣ್ಣ ಯಾವ ಸಂಸ್ಥಾನದಲ್ಲಿ ಸೇವೆ ಸಲ್ಲಿಸಿದರು?",
-          "optionsEn": ["Mysore", "Kittur", "Keladi"],
-          "optionsKn": ["ಮೈಸೂರು", "ಕಿತ್ತೂರು", "ಕೆಳದಿ"],
+          "questionEn": "What was Basavanna's famous teaching?",
+          "questionKn": "ಬಸವಣ್ಣನವರ ಪ್ರಸಿದ್ಧ ಬೋಧನೆ ಯಾವುದು?",
+          "optionsEn": ["Knowledge is Power", "Work is Worship", "Unity is Strength"],
+          "optionsKn": ["ಜ್ಞಾನವೇ ಶಕ್ತಿ", "ಕಾಯಕವೇ ಕೈಲಾಸ", "ಒಗ್ಗಟ್ಟಿನಲ್ಲಿ ಬಲವಿದೆ"],
           "correctIndex": 1
         }
       ]
     },
     {
       "id": "2",
+      "nameEn": "Kumara Rama",
+      "nameKn": "ಕುಮಾರರಾಮ",
+      "districtEn": "Ballari",
+      "districtKn": "ಬಳ್ಳಾರಿ",
+      "storyEn": [
+        "Kumara Rama was a legendary prince known for his incredible bravery.",
+        "He was a great warrior who protected his kingdom with loyalty and courage.",
+        "His life inspired the founders of the great Vijayanagara Empire."
+      ],
+      "storyKn": [
+        "ಕುಮಾರರಾಮ ಅದ್ಭುತ ಶೌರ್ಯಕ್ಕೆ ಹೆಸರಾದ ಪೌರಾಣಿಕ ರಾಜಕುಮಾರ.",
+        "ಅವರು ತಮ್ಮ ರಾಜ್ಯವನ್ನು ನಿಷ್ಠೆ ಮತ್ತು ಧೈರ್ಯದಿಂದ ರಕ್ಷಿಸಿದ ಮಹಾನ್ ಯೋಧರಾಗಿದ್ದರು.",
+        "ಅವರ ಜೀವನವು ಮಹಾನ್ ವಿಜಯನಗರ ಸಾಮ್ರಾಜ್ಯದ ಸ್ಥಾಪಕರಿಗೆ ಸ್ಫೂರ್ತಿ ನೀಡಿತು."
+      ],
+      "imageResName": "kumara_rama",
+      "statueLocation": "Kampli, Ballari",
+      "quiz": [
+        {
+          "questionEn": "Which empire did Kumara Rama inspire?",
+          "questionKn": "ಕುಮಾರರಾಮ ಯಾವ ಸಾಮ್ರಾಜ್ಯಕ್ಕೆ ಸ್ಫೂರ್ತಿ ನೀಡಿದರು?",
+          "optionsEn": ["Mysore", "Vijayanagara", "Chalukya"],
+          "optionsKn": ["ಮೈಸೂರು", "ವಿಜಯನಗರ", "ಚಾಲುಕ್ಯ"],
+          "correctIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "nameEn": "Kittur Rani Chennamma",
+      "nameKn": "ಕಿತ್ತೂರು ರಾಣಿ ಚೆನ್ನಮ್ಮ",
+      "districtEn": "Belagavi",
+      "districtKn": "ಬೆಳಗಾವಿ",
+      "storyEn": [
+        "Rani Chennamma was the brave queen of Kittur in Belagavi.",
+        "She was one of the first Indian queens to lead an army against the British.",
+        "She is famous for her fearless words: 'Why should I pay you tax?'"
+      ],
+      "storyKn": [
+        "ರಾಣಿ ಚೆನ್ನಮ್ಮ ಬೆಳಗಾವಿಯ ಕಿತ್ತೂರಿನ ವೀರ ರಾಣಿಯಾಗಿದ್ದರು.",
+        "ಬ್ರಿಟಿಷರ ವಿರುದ್ಧ ಸೈನ್ಯವನ್ನು ಮುನ್ನಡೆಸಿದ ಭಾರತದ ಮೊದಲ ರಾಣಿಯರಲ್ಲಿ ಒಬ್ಬರು.",
+        "ಅವರು 'ನಿಮಗೆ ಯಾಕೆ ಕೊಡಬೇಕು ಕಪ್ಪ?' ಎಂಬ ಭಯವಿಲ್ಲದ ಮಾತುಗಳಿಗೆ ಪ್ರಸಿದ್ಧರಾಗಿದ್ದಾರೆ."
+      ],
+      "imageResName": "chennamma",
+      "statueLocation": "Kittur Fort, Belagavi",
+      "quiz": [
+        {
+          "questionEn": "Which place did Rani Chennamma rule?",
+          "questionKn": "ರಾಣಿ ಚೆನ್ನಮ್ಮ ಯಾವ ಪ್ರದೇಶವನ್ನು ಆಳಿದರು?",
+          "optionsEn": ["Mysore", "Kittur", "Hampi"],
+          "optionsKn": ["ಮೈಸೂರು", "ಕಿತ್ತೂರು", "ಹಂಪಿ"],
+          "correctIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "nameEn": "Kempegowda",
+      "nameKn": "ಕೆಂಪೇಗೌಡ",
+      "districtEn": "Bengaluru Urban",
+      "districtKn": "ಬೆಂಗಳೂರು ನಗರ",
+      "storyEn": [
+        "Kempegowda is known as the founder of the city of Bengaluru.",
+        "He dreamt of a beautiful city and built many lakes and parks.",
+        "He built the four famous watchtowers to mark the boundaries of Bengaluru."
+      ],
+      "storyKn": [
+        "ಕೆಂಪೇಗೌಡರು ಬೆಂಗಳೂರು ನಗರದ ಸ್ಥಾಪಕರೆಂದು ಪ್ರಸಿದ್ಧರಾಗಿದ್ದಾರೆ.",
+        "ಅವರು ಸುಂದರ ನಗರದ ಕನಸು ಕಂಡು ಅನೇಕ ಕೆರೆ ಮತ್ತು ಉದ್ಯಾನವನಗಳನ್ನು ನಿರ್ಮಿಸಿದರು.",
+        "ಅವರು ಬೆಂಗಳೂರಿನ ಗಡಿಗಳನ್ನು ಗುರುತಿಸಲು ನಾಲ್ಕು ಪ್ರಸಿದ್ಧ ಗೋಪುರಗಳನ್ನು ನಿರ್ಮಿಸಿದರು."
+      ],
+      "imageResName": "kempegowda",
+      "statueLocation": "Vidhana Soudha, Bengaluru",
+      "quiz": [
+        {
+          "questionEn": "Which city was founded by Kempegowda?",
+          "questionKn": "ಕೆಂಪೇಗೌಡರು ಯಾವ ನಗರವನ್ನು ಸ್ಥಾಪಿಸಿದರು?",
+          "optionsEn": ["Mysore", "Bengaluru", "Mangaluru"],
+          "optionsKn": ["ಮೈಸೂರು", "ಬೆಂಗಳೂರು", "ಮಂಗಳೂರು"],
+          "correctIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "nameEn": "Kalyan Shetty",
+      "nameKn": "ಕಲ್ಯಾಣ ಶೆಟ್ಟಿ",
+      "districtEn": "Bidar",
+      "districtKn": "ಬೀದರ್",
+      "storyEn": [
+        "Kalyan Shetty was a brave youth from Bidar who fought for freedom.",
+        "He led a group called the Tarun Sangh to help people live freely.",
+        "His courage inspired many young people in Bidar to join the freedom movement."
+      ],
+      "storyKn": [
+        "ಕಲ್ಯಾಣ ಶೆಟ್ಟಿ ಬೀದರ್‌ನ ಸ್ವಾತಂತ್ರ್ಯಕ್ಕಾಗಿ ಹೋರಾಡಿದ ಧೈರ್ಯಶಾಲಿ ಯುವಕ.",
+        "ಜನರು ಸ್ವತಂತ್ರವಾಗಿ ಬದುಕಲು ಸಹಾಯ ಮಾಡಲು ಅವರು ತರುಣ್ ಸಂಘ ಎಂಬ ತಂಡವನ್ನು ಮುನ್ನಡೆಸಿದರು.",
+        "ಅವರ ಶೌರ್ಯವು ಬೀದರ್‌ನ ಅನೇಕ ಯುವಕರನ್ನು ಸ್ವಾತಂತ್ರ್ಯ ಚಳುವಳಿಗೆ ಸೇರಲು ಪ್ರೇರೇಪಿಸಿತು."
+      ],
+      "imageResName": "kalyan_shetty",
+      "statueLocation": "Bidar Market Square",
+      "quiz": [
+        {
+          "questionEn": "Which group did Kalyan Shetty lead?",
+          "questionKn": "ಕಲ್ಯಾಣ ಶೆಟ್ಟಿ ಯಾವ ತಂಡವನ್ನು ಮುನ್ನಡೆಸಿದರು?",
+          "optionsEn": ["Army", "Tarun Sangh", "Naval Fleet"],
+          "optionsKn": ["ಸೈನ್ಯ", "ತರುಣ್ ಸಂಘ", "ನೌಕಾಪಡೆ"],
+          "correctIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "nameEn": "Shankarappa",
+      "nameKn": "ಶಂಕರಪ್ಪ",
+      "districtEn": "Chamarajanagar",
+      "districtKn": "ಚಾಮರಾಜನಗರ",
+      "storyEn": [
+        "Shankarappa was a unique hero who loved his country very much.",
+        "He took a vow never to get married until India became free from British rule.",
+        "He kept his promise and only married after India won independence in 1947."
+      ],
+      "storyKn": [
+        "ಶಂಕರಪ್ಪ ತನ್ನ ದೇಶವನ್ನು ತುಂಬಾ ಪ್ರೀತಿಸುತ್ತಿದ್ದ ಒಬ್ಬ ವಿಶಿಷ್ಟ ವೀರ.",
+        "ಭಾರತ ಬ್ರಿಟಿಷರ ಆಡಳಿತದಿಂದ ಮುಕ್ತವಾಗುವವರೆಗೆ ಮದುವೆಯಾಗುವುದಿಲ್ಲ ಎಂದು ಅವರು ಪ್ರತಿಜ್ಞೆ ಮಾಡಿದ್ದರು.",
+        "ಅವರು ತಮ್ಮ ವಾಗ್ದಾನವನ್ನು ಉಳಿಸಿಕೊಂಡರು ಮತ್ತು 1947 ರಲ್ಲಿ ಸ್ವಾತಂತ್ರ್ಯ ಬಂದ ನಂತರವೇ ಮದುವೆಯಾದರು."
+      ],
+      "imageResName": "shankarappa",
+      "statueLocation": "Chamarajanagar Town Hall",
+      "quiz": [
+        {
+          "questionEn": "When did Shankarappa decide to marry?",
+          "questionKn": "ಶಂಕರಪ್ಪ ಯಾವಾಗ ಮದುವೆಯಾಗಲು ನಿರ್ಧರಿಸಿದರು?",
+          "optionsEn": ["In 1920", "After Independence in 1947", "Before the war"],
+          "optionsKn": ["1920 ರಲ್ಲಿ", "1947 ರ ಸ್ವಾತಂತ್ರ್ಯದ ನಂತರ", "ಯುದ್ಧದ ಮೊದಲು"],
+          "correctIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "nameEn": "Sir M. Visvesvaraya",
+      "nameKn": "ಸರ್ ಎಂ. ವಿಶ್ವೇಶ್ವರಯ್ಯ",
+      "districtEn": "Chikkaballapur",
+      "districtKn": "ಚಿಕ್ಕಬಳ್ಳಾಪುರ",
+      "storyEn": [
+        "Sir M. Visvesvaraya was a world-famous engineer born in Chikkaballapur.",
+        "He built the magnificent KRS dam and many other important projects.",
+        "His birthday is celebrated as Engineers' Day in India every year."
+      ],
+      "storyKn": [
+        "ಸರ್ ಎಂ. ವಿಶ್ವೇಶ್ವರಯ್ಯನವರು ಚಿಕ್ಕಬಳ್ಳಾಪುರದಲ್ಲಿ ಜನಿಸಿದ ವಿಶ್ವವಿಖ್ಯಾತ ಎಂಜಿನಿಯರ್.",
+        "ಅವರು ಭವ್ಯವಾದ ಕೆಆರ್‌ಎಸ್ ಅಣೆಕಟ್ಟು ಮತ್ತು ಅನೇಕ ಪ್ರಮುಖ ಯೋಜನೆಗಳನ್ನು ನಿರ್ಮಿಸಿದರು.",
+        "ಅವರ ಜನ್ಮದಿನವನ್ನು ಪ್ರತಿವರ್ಷ ಭಾರತದಲ್ಲಿ ಎಂಜಿನಿಯರ್‌ಗಳ ದಿನವಾಗಿ ಆಚರಿಸಲಾಗುತ್ತದೆ."
+      ],
+      "imageResName": "visvesvaraya",
+      "statueLocation": "Muddenahalli, Chikkaballapur",
+      "quiz": [
+        {
+          "questionEn": "What was Sir M. Visvesvaraya's profession?",
+          "questionKn": "ಸರ್ ಎಂ. ವಿಶ್ವೇಶ್ವರಯ್ಯನವರ ವೃತ್ತಿ ಯಾವುದಾಗಿತ್ತು?",
+          "optionsEn": ["Doctor", "Engineer", "Farmer"],
+          "optionsKn": ["ವೈದ್ಯ", "ಎಂಜಿನಿಯರ್", "ರೈತ"],
+          "correctIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "nameEn": "Sala",
+      "nameKn": "ಸಳ",
+      "districtEn": "Chikkamagaluru",
+      "districtKn": "ಚಿಕ್ಕಮಗಳೂರು",
+      "storyEn": [
+        "Sala was the legendary founder of the famous Hoysala Empire.",
+        "It is said he saved his teacher by killing a tiger with a single strike.",
+        "The word 'Hoysala' means 'Strike Sala', recalling his brave act."
+      ],
+      "storyKn": [
+        "ಸಳ ಪ್ರಸಿದ್ಧ ಹೊಯ್ಸಳ ಸಾಮ್ರಾಜ್ಯದ ಪೌರಾಣಿಕ ಸ್ಥಾಪಕ.",
+        "ಒಂದೇ ಹೊಡೆತದಲ್ಲಿ ಹುಲಿಯನ್ನು ಕೊಲ್ಲುವ ಮೂಲಕ ಅವರು ತಮ್ಮ ಗುರುಗಳನ್ನು ಉಳಿಸಿದರು ಎಂದು ಹೇಳಲಾಗುತ್ತದೆ.",
+        "ಅವರ ಶೌರ್ಯದ ಕಾರ್ಯವನ್ನು ನೆನಪಿಸುವ 'ಹೊಯ್ ಸಳ' ಎಂದರೆ 'ಹೊಡೆ ಸಳ' ಎಂದರ್ಥ."
+      ],
+      "imageResName": "sala",
+      "statueLocation": "Angadi Village, Chikkamagaluru",
+      "quiz": [
+        {
+          "questionEn": "Which empire did Sala found?",
+          "questionKn": "ಸಳ ಯಾವ ಸಾಮ್ರಾಜ್ಯವನ್ನು ಸ್ಥಾಪಿಸಿದರು?",
+          "optionsEn": ["Mysore", "Hoysala", "Kadamba"],
+          "optionsKn": ["ಮೈಸೂರು", "ಹೊಯ್ಸಳ", "ಕದಂಬ"],
+          "correctIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "9",
       "nameEn": "Onake Obavva",
       "nameKn": "ಓಬವ್ವ",
       "districtEn": "Chitradurga",
       "districtKn": "ಚಿತ್ರದುರ್ಗ",
       "storyEn": [
-        "Onake Obavva was a brave woman who fought the forces of Hyder Ali single-handedly.",
-        "She used a pestle (Onake) to kill the enemy soldiers who were trying to sneak into the Chitradurga Fort.",
-        "Her bravery is celebrated as a symbol of female courage in Karnataka."
+        "Onake Obavva was a brave woman from the fort city of Chitradurga.",
+        "She defended the fort single-handedly against a large army.",
+        "She used a wooden pestle (Onake) to protect her land from the enemies."
       ],
       "storyKn": [
-        "ಓಬವ್ವ ಹೈದರ್ ಅಲಿಯ ಸೈನ್ಯದ ವಿರುದ್ಧ ಏಕಾಂಗಿಯಾಗಿ ಹೋರಾಡಿದ ವೀರ ಮಹಿಳೆ.",
-        "ಚಿತ್ರದುರ್ಗದ ಕೋಟೆಯೊಳಗೆ ನುಸುಳಲು ಯತ್ನಿಸುತ್ತಿದ್ದ ಶತ್ರು ಸೈನಿಕರನ್ನು ಕೊಲ್ಲಲು ಅವರು ಒನಕೆಯನ್ನು ಬಳಸಿದರು.",
-        "ಅವರ ಶೌರ್ಯವನ್ನು ಕರ್ನಾಟಕದಲ್ಲಿ ಸ್ತ್ರೀ ಧೈರ್ಯದ ಸಂಕೇತವಾಗಿ ಆಚರಿಸಲಾಗುತ್ತದೆ."
+        "ಓಬವ್ವ ಕೋಟೆಗಳ ನಾಡು ಚಿತ್ರದುರ್ಗದ ವೀರ ಮಹಿಳೆ.",
+        "ಅವರು ದೊಡ್ಡ ಸೈನ್ಯದ ವಿರುದ್ಧ ಕೋಟೆಯನ್ನು ಏಕಾಂಗಿಯಾಗಿ ರಕ್ಷಿಸಿದರು.",
+        "ತಮ್ಮ ನಾಡನ್ನು ಶತ್ರುಗಳಿಂದ ರಕ್ಷಿಸಲು ಅವರು ಮರದ ಒನಕೆಯನ್ನು ಬಳಸಿದರು."
       ],
       "imageResName": "obavva",
       "statueLocation": "Chitradurga Fort Entrance",
       "quiz": [
         {
-          "questionEn": "What weapon did Obavva use to fight?",
-          "questionKn": "ಓಬವ್ವ ಹೋರಾಡಲು ಯಾವ ಆಯುಧವನ್ನು ಬಳಸಿದರು?",
-          "optionsEn": ["Sword", "Spear", "Pestle (Onake)"],
-          "optionsKn": ["ಖಡ್ಗ", "ಈಟಿ", "ಒನಕೆ"],
-          "correctIndex": 2
+          "questionEn": "What did Obavva use to fight?",
+          "questionKn": "ಓಬವ್ವ ಹೋರಾಡಲು ಏನನ್ನು ಬಳಸಿದರು?",
+          "optionsEn": ["Sword", "Pestle (Onake)", "Spear"],
+          "optionsKn": ["ಖಡ್ಗ", "ಒನಕೆ", "ಈಟಿ"],
+          "correctIndex": 1
         }
       ]
-    }
+    },
+    {
+      "id": "10",
+      "nameEn": "Rani Abbakka Chowta",
+      "nameKn": "ರಾಣಿ ಅಬ್ಬಕ್ಕ ಚೌಟ",
+      "districtEn": "Dakshina Kannada",
+      "districtKn": "ದಕ್ಷಿಣ ಕನ್ನಡ",
+      "storyEn": [
+        "Rani Abbakka was the fearless queen of Ullal in Dakshina Kannada.",
+        "She is known as the 'Pepper Queen' who defeated powerful foreign navies.",
+        "She was one of the first Indians to fight for freedom against colonial powers."
+      ],
+      "storyKn": [
+        "ರಾಣಿ ಅಬ್ಬಕ್ಕ ದಕ್ಷಿಣ ಕನ್ನಡದ ಉಳ್ಳಾಲದ ಭಯವಿಲ್ಲದ ರಾಣಿ.",
+        "ಅವರನ್ನು ಶಕ್ತಿಯುತ ವಿದೇಶಿ ನೌಕಾಪಡೆಗಳನ್ನು ಸೋಲಿಸಿದ 'ಅಭಯ ರಾಣಿ' ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ.",
+        "ವಸಾಹತುಶಾಹಿ ಶಕ್ತಿಗಳ ವಿರುದ್ಧ ಸ್ವಾತಂತ್ರ್ಯಕ್ಕಾಗಿ ಹೋರಾಡಿದ ಮೊದಲ ಭಾರತೀಯರಲ್ಲಿ ಅವರು ಒಬ್ಬರು."
+      ],
+      "imageResName": "abbakka",
+      "statueLocation": "Ullal, Dakshina Kannada",
+      "quiz": [
+        {
+          "questionEn": "What title was given to Rani Abbakka?",
+          "questionKn": "ರಾಣಿ ಅಬ್ಬಕ್ಕನಿಗೆ ಯಾವ ಬಿರುದು ನೀಡಲಾಗಿತ್ತು?",
+          "optionsEn": ["Gold Queen", "Pepper Queen", "Silk Queen"],
+          "optionsKn": ["ಚಿನ್ನದ ರಾಣಿ", "ಅಭಯ ರಾಣಿ", "ರೇಷ್ಮೆ ರಾಣಿ"],
+          "correctIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "nameEn": "Dhondiya Wagh",
+      "nameKn": "ಧೋಂಡಿಯಾ ವಾಘ್",
+      "districtEn": "Davanagere",
+      "districtKn": "ದಾವಣಗೆರೆ",
+      "storyEn": [
+        "Dhondiya Wagh was a brave leader who challenged the British early on.",
+        "He was so popular and respected that he was called the 'Lord of Both Worlds'.",
+        "He led a large group of people to protect their homes and traditions."
+      ],
+      "storyKn": [
+        "ಧೋಂಡಿಯಾ ವಾಘ್ ಆರಂಭದಲ್ಲಿಯೇ ಬ್ರಿಟಿಷರಿಗೆ ಸವಾಲು ಹಾಕಿದ ಶೌರ್ಯದ ನಾಯಕ.",
+        "ಅವರು ಎಷ್ಟು ಜನಪ್ರಿಯರಾಗಿದ್ದರು ಎಂದರೆ ಅವರನ್ನು 'ಉಭಯ ಲೋಕಧೀಶ್ವರ' ಎಂದು ಕರೆಯಲಾಗುತ್ತಿತ್ತು.",
+        "ಅವರು ತಮ್ಮ ಮನೆ ಮತ್ತು ಸಂಪ್ರದಾಯಗಳನ್ನು ರಕ್ಷಿಸಲು ಜನರ ದೊಡ್ಡ ತಂಡವನ್ನು ಮುನ್ನಡೆಸಿದರು."
+      ],
+      "imageResName": "dhondiya",
+      "statueLocation": "Chennagiri Fort, Davanagere",
+      "quiz": [
+        {
+          "questionEn": "What was Dhondiya Wagh called?",
+          "questionKn": "ಧೋಂಡಿಯಾ ವಾಘ್‌ನನ್ನು ಏನೆಂದು ಕರೆಯಲಾಗುತ್ತಿತ್ತು?",
+          "optionsEn": ["Lord of Forests", "Lord of Both Worlds", "Lord of Seas"],
+          "optionsKn": ["ಅರಣ್ಯಗಳ ಒಡೆಯ", "ಉಭಯ ಲೋಕಧೀಶ್ವರ", "ಸಮುದ್ರಗಳ ಒಡೆಯ"],
+          "correctIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "nameEn": "Alur Venkata Rao",
+      "nameKn": "ಆಲೂರು ವೆಂಕಟರಾಯರು",
+      "districtEn": "Dharwad",
+      "districtKn": "ಧಾರವಾಡ",
+      "storyEn": [
+        "Alur Venkata Rao is known as the 'High Priest of Kannada'.",
+        "He spent his life working to unite all Kannada speakers into one state.",
+        "His efforts led to the formation of our beautiful state of Karnataka."
+      ],
+      "storyKn": [
+        "ಆಲೂರು ವೆಂಕಟರಾಯರನ್ನು 'ಕನ್ನಡದ ಕುಲಪುರೋಹಿತ' ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ.",
+        "ಅವರು ಎಲ್ಲಾ ಕನ್ನಡದ ಜನರನ್ನು ಒಂದು ರಾಜ್ಯವಾಗಿ ಒಗ್ಗೂಡಿಸಲು ತಮ್ಮ ಜೀವನವನ್ನು ಕಳೆದರು.",
+        "ಅವರ ಪ್ರಯತ್ನದಿಂದಲೇ ನಮ್ಮ ಸುಂದರ ಕರ್ನಾಟಕ ರಾಜ್ಯ ರೂಪುಗೊಂಡಿತು."
+      ],
+      "imageResName": "alur_venkata_rao",
+      "statueLocation": "Alur Venkata Rao Circle, Dharwad",
+      "quiz": [
+        {
+          "questionEn": "What is Alur Venkata Rao called?",
+          "questionKn": "ಆಲೂರು ವೆಂಕಟರಾಯರನ್ನು ಏನೆಂದು ಕರೆಯುತ್ತಾರೆ?",
+          "optionsEn": ["King of Poets", "High Priest of Kannada", "Father of Science"],
+          "optionsKn": ["ಕವಿಗಳ ರಾಜ", "ಕನ್ನಡದ ಕುಲಪುರೋಹಿತ", "ವಿಜ್ಞಾನದ ತಂದೆ"],
+          "correctIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "nameEn": "Bhimaraya of Mundaragi",
+      "nameKn": "ಮುಂಡರಗಿ ಭೀಮರಾವ್",
+      "districtEn": "Gadag",
+      "districtKn": "ಗದಗ",
+      "storyEn": [
+        "Bhimaraya was a brave hero who fought against the British in 1857.",
+        "He led many people to protect their land and their freedom.",
+        "He is remembered for his great courage and love for his people."
+      ],
+      "storyKn": [
+        "ಭೀಮರಾವ್ 1857 ರಲ್ಲಿ ಬ್ರಿಟಿಷರ ವಿರುದ್ಧ ಹೋರಾಡಿದ ಶೌರ್ಯದ ವೀರ.",
+        "ಅವರು ತಮ್ಮ ಭೂಮಿ ಮತ್ತು ಸ್ವಾತಂತ್ರ್ಯವನ್ನು ರಕ್ಷಿಸಲು ಅನೇಕ ಜನರನ್ನು ಮುನ್ನಡೆಸಿದರು.",
+        "ಅವರ ಶೌರ್ಯ ಮತ್ತು ಜನರ ಮೇಲಿನ ಪ್ರೀತಿಗಾಗಿ ಅವರನ್ನು ಇಂದಿಗೂ ನೆನಪಿಸಿಕೊಳ್ಳಲಾಗುತ್ತದೆ."
+      ],
+      "imageResName": "bhimaraya",
+      "statueLocation": "Mundaragi, Gadag",
+      "quiz": [
+        {
+          "questionEn": "In which year did Bhimaraya fight the major revolt?",
+          "questionKn": "ಭೀಮರಾವ್ ಯಾವ ವರ್ಷದಲ್ಲಿ ಪ್ರಮುಖ ದಂಗೆಯನ್ನು ನಡೆಸಿದರು?",
+          "optionsEn": ["1947", "1857", "1920"],
+          "optionsKn": ["1947", "1857", "1920"],
+          "correctIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "nameEn": "Aigur Venkatadri Nayak",
+      "nameKn": "ಐಗೂರು ವೆಂಕಟಾದ್ರಿ ನಾಯಕ",
+      "districtEn": "Hassan",
+      "districtKn": "ಹಾಸನ",
+      "storyEn": [
+        "Venkatadri Nayak was a brave leader who fought from the thick forests.",
+        "He used clever tactics to protect his land for many years.",
+        "He showed that even with few resources, one can stand up for what is right."
+      ],
+      "storyKn": [
+        "ವೆಂಕಟಾದ್ರಿ ನಾಯಕ ದಟ್ಟ ಕಾಡುಗಳಿಂದ ಹೋರಾಡಿದ ಶೌರ್ಯದ ನಾಯಕ.",
+        "ಅವರು ತಮ್ಮ ಭೂಮಿಯನ್ನು ರಕ್ಷಿಸಲು ಹಲವು ವರ್ಷಗಳ ಕಾಲ ಜಾಣ್ಮೆಯ ತಂತ್ರಗಳನ್ನು ಬಳಸಿದರು.",
+        "ಕಡಿಮೆ ಸಂಪನ್ಮೂಲಗಳಿದ್ದರೂ ಸರಿಯಾದ ವಿಷಯಕ್ಕಾಗಿ ಧೈರ್ಯದಿಂದ ನಿಲ್ಲಬಹುದು ಎಂದು ಅವರು ತೋರಿಸಿಕೊಟ್ಟರು."
+      ],
+      "imageResName": "venkatadri_nayak",
+      "statueLocation": "Sakleshpur Fort, Hassan",
+      "quiz": [
+        {
+          "questionEn": "Where did Venkatadri Nayak lead his fight from?",
+          "questionKn": "ವೆಂಕಟಾದ್ರಿ ನಾಯಕ ತಮ್ಮ ಹೋರಾಟವನ್ನು ಎಲ್ಲಿಂದ ನಡೆಸಿದರು?",
+          "optionsEn": ["Cities", "Thick Forests", "Open Fields"],
+          "optionsKn": ["ನಗರಗಳು", "ದಟ್ಟ ಕಾಡುಗಳು", "ಬಯಲು ಪ್ರದೇಶಗಳು"],
+          "correctIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "nameEn": "Mailara Mahadevappa",
+      "nameKn": "ಮೈಲಾರ ಮಹದೇವಪ್ಪ",
+      "districtEn": "Haveri",
+      "districtKn": "ಹಾವೇರಿ",
+      "storyEn": [
+        "Mailara Mahadevappa was a devoted freedom fighter from Haveri.",
+        "He was the only person from Karnataka to join Gandhi in the Salt March.",
+        "He gave his life for the independence of our country."
+      ],
+      "storyKn": [
+        "ಮೈಲಾರ ಮಹದೇವಪ್ಪ ಹಾವೇರಿಯ ಸಮರ್ಪಿತ ಸ್ವಾತಂತ್ರ್ಯ ಹೋರಾಟಗಾರ.",
+        "ಗಾಂಧೀಜಿಯವರ ಉಪ್ಪಿನ ಸತ್ಯಾಗ್ರಹದಲ್ಲಿ ಕರ್ನಾಟಕದಿಂದ ಭಾಗವಹಿಸಿದ ಏಕೈಕ ವ್ಯಕ್ತಿ.",
+        "ಅವರು ನಮ್ಮ ದೇಶದ ಸ್ವಾತಂತ್ರ್ಯಕ್ಕಾಗಿ ತಮ್ಮ ಪ್ರಾಣವನ್ನೇ ಅರ್ಪಿಸಿದರು."
+      ],
+      "imageResName": "mailara",
+      "statueLocation": "Motebennur, Haveri",
+      "quiz": [
+        {
+          "questionEn": "Who did Mailara join in the Salt March?",
+          "questionKn": "ಉಪ್ಪಿನ ಸತ್ಯಾಗ್ರಹದಲ್ಲಿ ಮೈಲಾರ ಯಾರೊಂದಿಗೆ ಸೇರಿಕೊಂಡರು?",
+          "optionsEn": ["Nehru", "Mahatma Gandhi", "Patel"],
+          "optionsKn": ["ನೆಹರು", "ಮಹಾತ್ಮ ಗಾಂಧಿ", "ಪಟೇಲ್"],
+          "correctIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "nameEn": "Sardar Sharana Gouda Inamdar",
+      "nameKn": "ಸರ್ದಾರ್ ಶರಣಗೌಡ ಇನಾಂದಾರ್",
+      "districtEn": "Kalaburagi",
+      "districtKn": "ಕಲಬುರಗಿ",
+      "storyEn": [
+        "Sharana Gouda was known as the 'Lion of the Border'.",
+        "He fought bravely to free his region from unfair rule.",
+        "He worked hard to make Kalaburagi a part of independent India."
+      ],
+      "storyKn": [
+        "ಶರಣಗೌಡರನ್ನು 'ಗಡಿ ನಾಡಿನ ಸಿಂಹ' ಎಂದು ಕರೆಯಲಾಗುತ್ತಿತ್ತು.",
+        "ಅವರು ಅನ್ಯಾಯದ ಆಡಳಿತದಿಂದ ತಮ್ಮ ಪ್ರದೇಶವನ್ನು ಮುಕ್ತಗೊಳಿಸಲು ಧೈರ್ಯದಿಂದ ಹೋರಾಡಿದರು.",
+        "ಕಲಬುರಗಿಯನ್ನು ಸ್ವತಂತ್ರ ಭಾರತದ ಭಾಗವಾಗಿಸಲು ಅವರು ಶ್ರಮಿಸಿದರು."
+      ],
+      "imageResName": "sharana_gouda",
+      "statueLocation": "Kalaburagi Public Park",
+      "quiz": [
+        {
+          "questionEn": "What was Sharana Gouda's nickname?",
+          "questionKn": "ಶರಣಗೌಡರ ಅಡ್ಡಹೆಸರು ಏನಿತ್ತು?",
+          "optionsEn": ["Eagle of Sky", "Lion of the Border", "Tiger of Hills"],
+          "optionsKn": ["ಆಕಾಶದ ಹದ್ದು", "ಗಡಿ ನಾಡಿನ ಸಿಂಹ", "ಬೆಟ್ಟದ ಹುಲಿ"],
+          "correctIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "17",
+      "nameEn": "Field Marshal K.M. Cariappa",
+      "nameKn": "ಫೀಲ್ಡ್ ಮಾರ್ಷಲ್ ಕೆ.ಎಂ. ಕಾರ್ಯಪ್ಪ",
+      "districtEn": "Kodagu",
+      "districtKn": "ಕೊಡಗು",
+      "storyEn": [
+        "K.M. Cariappa was the first Indian Commander-in-Chief of the Army.",
+        "He was a brave soldier who loved discipline and his country.",
+        "He taught everyone that serving the nation is the highest honor."
+      ],
+      "storyKn": [
+        "ಕೆ.ಎಂ. ಕಾರ್ಯಪ್ಪನವರು ಭಾರತೀಯ ಭೂಸೈನ್ಯದ ಮೊದಲ ದಂಡನಾಯಕರಾಗಿದ್ದರು.",
+        "ಅವರು ಶಿಸ್ತು ಮತ್ತು ದೇಶವನ್ನು ಪ್ರೀತಿಸುತ್ತಿದ್ದ ಧೈರ್ಯಶಾಲಿ ಸೈನಿಕರಾಗಿದ್ದರು.",
+        "ದೇಶದ ಸೇವೆ ಮಾಡುವುದು ಅತ್ಯುನ್ನತ ಗೌರವ ಎಂದು ಅವರು ಎಲ್ಲರಿಗೂ ಕಲಿಸಿದರು."
+      ],
+      "imageResName": "cariappa",
+      "statueLocation": "Madikeri, Kodagu",
+      "quiz": [
+        {
+          "questionEn": "What was K.M. Cariappa's highest military rank?",
+          "questionKn": "ಕೆ.ಎಂ. ಕಾರ್ಯಪ್ಪನವರ ಅತ್ಯುನ್ನತ ಮಿಲಿಟರಿ ಶ್ರೇಣಿ ಯಾವುದು?",
+          "optionsEn": ["Captain", "Field Marshal", "Major"],
+          "optionsKn": ["ಕ್ಯಾಪ್ಟನ್", "ಫೀಲ್ಡ್ ಮಾರ್ಷಲ್", "ಮೇಜರ್"],
+          "correctIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "18",
+      "nameEn": "T. Chennaiah",
+      "nameKn": "ಟಿ. ಚೆನ್ನಯ್ಯ",
+      "districtEn": "Kolar",
+      "districtKn": "ಕೋಲಾರ",
+      "storyEn": [
+        "T. Chennaiah was a hero who worked for the justice of people in Kolar.",
+        "He was part of the Vidurashwattha struggle for freedom.",
+        "He dedicated his life to helping the poor and the hardworking people."
+      ],
+      "storyKn": [
+        "ಟಿ. ಚೆನ್ನಯ್ಯ ಕೋಲಾರದ ಜನರ ನ್ಯಾಯಕ್ಕಾಗಿ ಶ್ರಮಿಸಿದ ವೀರ.",
+        "ಅವರು ವಿದುರಾಶ್ವತ್ಥ ಸ್ವಾತಂತ್ರ್ಯ ಹೋರಾಟದ ಭಾಗವಾಗಿದ್ದರು.",
+        "ಅವರು ಬಡವರು ಮತ್ತು ಶ್ರಮಜೀವಿಗಳಿಗೆ ಸಹಾಯ ಮಾಡಲು ತಮ್ಮ ಜೀವನವನ್ನು ಮುಡಿಪಾಗಿಟ್ಟರು."
+      ],
+      "imageResName": "chennaiah",
+      "statueLocation": "Kolar District Office",
+      "quiz": [
+        {
+          "questionEn": "In which struggle was T. Chennaiah involved?",
+          "questionKn": "ಟಿ. ಚೆನ್ನಯ್ಯ ಯಾವ ಹೋರಾಟದಲ್ಲಿ ತೊಡಗಿಸಿಕೊಂಡಿದ್ದರು?",
+          "optionsEn": ["Dandi March", "Vidurashwattha Struggle", "Quit India"],
+          "optionsKn": ["ದಂಡಿ ಯಾತ್ರೆ", "ವಿದುರಾಶ್ವತ್ಥ ಹೋರಾಟ", "ಕ್ವಿಟ್ ಇಂಡಿಯಾ"],
+          "correctIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "19",
+      "nameEn": "Veerappa of Koppal",
+      "nameKn": "ಕೊಪ್ಪಳದ ವೀರಪ್ಪ",
+      "districtEn": "Koppal",
+      "districtKn": "ಕೊಪ್ಪಳ",
+      "storyEn": [
+        "Veerappa was a local hero who led a rebellion for freedom in 1819.",
+        "He showed that even small towns can have great fighters.",
+        "He is remembered for his bravery in protecting his home and people."
+      ],
+      "storyKn": [
+        "ವೀರಪ್ಪ 1819 ರಲ್ಲಿ ಸ್ವಾತಂತ್ರ್ಯಕ್ಕಾಗಿ ದಂಗೆಯನ್ನು ಮುನ್ನಡೆಸಿದ ಸ್ಥಳೀಯ ವೀರ.",
+        "ಸಣ್ಣ ಪಟ್ಟಣಗಳಲ್ಲೂ ಮಹಾನ್ ಹೋರಾಟಗಾರರು ಇರಬಹುದು ಎಂದು ಅವರು ತೋರಿಸಿಕೊಟ್ಟರು.",
+        "ತನ್ನ ಮನೆ ಮತ್ತು ಜನರನ್ನು ರಕ್ಷಿಸಿದ ಅವರ ಶೌರ್ಯಕ್ಕಾಗಿ ಅವರನ್ನು ಇಂದಿಗೂ ನೆನಪಿಸಿಕೊಳ್ಳಲಾಗುತ್ತದೆ."
+      ],
+      "imageResName": "veerappa_koppal",
+      "statueLocation": "Koppal Fort Entrance",
+      "quiz": [
+        {
+          "questionEn": "When did Veerappa lead the rebellion?",
+          "questionKn": "ವೀರಪ್ಪ ಯಾವಾಗ ದಂಗೆಯನ್ನು ಮುನ್ನಡೆಸಿದರು?",
+          "optionsEn": ["1942", "1819", "1900"],
+          "optionsKn": ["1942", "1819", "1900"],
+          "correctIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "20",
+      "nameEn": "Bomber Kalayya",
+      "nameKn": "ಬಾಂಬರ್ ಕಾಲಯ್ಯ",
+      "districtEn": "Mandya",
+      "districtKn": "ಮಂಡ್ಯ",
+      "storyEn": [
+        "Bomber Kalayya was a young student hero from Mandya.",
+        "He showed great bravery during the Quit India movement.",
+        "His spirit of freedom inspired many young children to love their country."
+      ],
+      "storyKn": [
+        "ಬಾಂಬರ್ ಕಾಲಯ್ಯ ಮಂಡ್ಯದ ಒಬ್ಬ ಯುವ ವಿದ್ಯಾರ್ಥಿ ವೀರ.",
+        "ಕ್ವಿಟ್ ಇಂಡಿಯಾ ಚಳುವಳಿಯ ಸಮಯದಲ್ಲಿ ಅವರು ಅಪಾರ ಶೌರ್ಯವನ್ನು ತೋರಿಸಿದರು.",
+        "ಅವರ ಸ್ವಾತಂತ್ರ್ಯದ ಸ್ಫೂರ್ತಿಯು ಅನೇಕ ಯುವ ಮಕ್ಕಳಲ್ಲಿ ದೇಶಪ್ರೇಮವನ್ನು ಜಾಗೃತಗೊಳಿಸಿತು."
+      ],
+      "imageResName": "kalayya",
+      "statueLocation": "Mandya High School Ground",
+      "quiz": [
+        {
+          "questionEn": "Which movement was Bomber Kalayya part of?",
+          "questionKn": "ಬಾಂಬರ್ ಕಾಲಯ್ಯ ಯಾವ ಚಳುವಳಿಯ ಭಾಗವಾಗಿದ್ದರು?",
+          "optionsEn": ["Salt Satyagraha", "Quit India Movement", "Civil Disobedience"],
+          "optionsKn": ["ಉಪ್ಪಿನ ಸತ್ಯಾಗ್ರಹ", "ಕ್ವಿಟ್ ಇಂಡಿಯಾ ಚಳುವಳಿ", "ನಾಗರಿಕ ಅಸಹಕಾರ"],
+          "correctIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "21",
+      "nameEn": "Chamaraja Wodeyar X",
+      "nameKn": "ಹತ್ತನೇ ಚಾಮರಾಜ ಒಡೆಯರ್",
+      "districtEn": "Mysuru",
+      "districtKn": "ಮೈಸೂರು",
+      "storyEn": [
+        "Chamaraja Wodeyar was a kind and progressive king of Mysuru.",
+        "He started many schools and hospitals for the welfare of people.",
+        "He worked to make Mysuru one of the most advanced places in India."
+      ],
+      "storyKn": [
+        "ಚಾಮರಾಜ ಒಡೆಯರ್ ಮೈಸೂರಿನ ದಯಾಳು ಮತ್ತು ಪ್ರಗತಿಪರ ರಾಜರಾಗಿದ್ದರು.",
+        "ಅವರು ಜನರ ಕಲ್ಯಾಣಕ್ಕಾಗಿ ಅನೇಕ ಶಾಲೆಗಳು ಮತ್ತು ಆಸ್ಪತ್ರೆಗಳನ್ನು ಪ್ರಾರಂಭಿಸಿದರು.",
+        "ಮೈಸೂರನ್ನು ಭಾರತದ ಅತ್ಯಂತ ಮುಂದುವರಿದ ಪ್ರದೇಶಗಳಲ್ಲಿ ಒಂದನ್ನಾಗಿ ಮಾಡಲು ಅವರು ಶ್ರಮಿಸಿದರು."
+      ],
+      "imageResName": "chamaraja_wodeyar",
+      "statueLocation": "Mysore Palace Entrance",
+      "quiz": [
+        {
+          "questionEn": "Which city was ruled by Chamaraja Wodeyar?",
+          "questionKn": "ಚಾಮರಾಜ ಒಡೆಯರ್ ಯಾವ ನಗರವನ್ನು ಆಳಿದರು?",
+          "optionsEn": ["Hubballi", "Mysuru", "Bidar"],
+          "optionsKn": ["ಹುಬ್ಬಳ್ಳಿ", "ಮೈಸೂರು", "ಬೀದರ್"],
+          "correctIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "22",
+      "nameEn": "Krishnacharya Joshi",
+      "nameKn": "ಕೃಷ್ಣಾಚಾರ್ಯ ಜೋಶಿ",
+      "districtEn": "Raichur",
+      "districtKn": "ರಾಯಚೂರು",
+      "storyEn": [
+        "Krishnacharya Joshi was a dedicated freedom fighter from Raichur.",
+        "He organized people and taught them about their rights and freedom.",
+        "He spent his whole life working for a free and happy India."
+      ],
+      "storyKn": [
+        "ಕೃಷ್ಣಾಚಾರ್ಯ ಜೋಶಿ ರಾಯಚೂರಿನ ಒಬ್ಬ ಸಮರ್ಪಿತ ಸ್ವಾತಂತ್ರ್ಯ ಹೋರಾಟಗಾರ.",
+        "ಅವರು ಜನರನ್ನು ಒಗ್ಗೂಡಿಸಿ ಅವರಿಗೆ ತಮ್ಮ ಹಕ್ಕುಗಳು ಮತ್ತು ಸ್ವಾತಂತ್ರ್ಯದ ಬಗ್ಗೆ ತಿಳಿಸಿದರು.",
+        "ಅವರು ಸ್ವತಂತ್ರ ಮತ್ತು ಸುಖಿ ಭಾರತಕ್ಕಾಗಿ ತಮ್ಮ ಇಡೀ ಜೀವನವನ್ನು ಕಳೆದರು."
+      ],
+      "imageResName": "krishnacharya_joshi",
+      "statueLocation": "Raichur City Center",
+      "quiz": [
+        {
+          "questionEn": "What did Krishnacharya Joshi teach the people?",
+          "questionKn": "ಕೃಷ್ಣಾಚಾರ್ಯ ಜೋಶಿ ಜನರಿಗೆ ಏನನ್ನು ಬೋಧಿಸಿದರು?",
+          "optionsEn": ["About Cooking", "About Rights and Freedom", "About Stars"],
+          "optionsKn": ["ಅಡುಗೆಯ ಬಗ್ಗೆ", "ಹಕ್ಕುಗಳು ಮತ್ತು ಸ್ವಾತಂತ್ರ್ಯದ ಬಗ್ಗೆ", "ನಕ್ಷತ್ರಗಳ ಬಗ್ಗೆ"],
+          "correctIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "23",
+      "nameEn": "Kengal Hanumanthaiah",
+      "nameKn": "ಕೆಂಗಲ್ ಹನುಮಂತಯ್ಯ",
+      "districtEn": "Ramanagara",
+      "districtKn": "ರಾಮನಗರ",
+      "storyEn": [
+        "Kengal Hanumanthaiah was a great leader and the second CM of Karnataka.",
+        "He is known as the 'Architect of Vidhana Soudha' in Bengaluru.",
+        "He dreamt of a building that showed the pride of Kannada people."
+      ],
+      "storyKn": [
+        "ಕೆಂಗಲ್ ಹನುಮಂತಯ್ಯನವರು ಕರ್ನಾಟಕದ ಎರಡನೇ ಮುಖ್ಯಮಂತ್ರಿ ಮತ್ತು ಮಹಾನ್ ನಾಯಕ.",
+        "ಅವರನ್ನು ಬೆಂಗಳೂರಿನ 'ವಿಧಾನಸೌಧದ ಶಿಲ್ಪಿ' ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ.",
+        "ಕನ್ನಡಿಗರ ಹೆಮ್ಮೆಯನ್ನು ತೋರಿಸುವ ಕಟ್ಟಡದ ಕನಸು ಅವರು ಕಂಡಿದ್ದರು."
+      ],
+      "imageResName": "kengal",
+      "statueLocation": "Vidhana Soudha, Bengaluru",
+      "quiz": [
+        {
+          "questionEn": "Which building was envisioned by Kengal Hanumanthaiah?",
+          "questionKn": "ಕೆಂಗಲ್ ಹನುಮಂತಯ್ಯನವರು ಯಾವ ಕಟ್ಟಡವನ್ನು ನಿರ್ಮಿಸಲು ಕಾರಣರಾದರು?",
+          "optionsEn": ["Red Fort", "Vidhana Soudha", "Taj Mahal"],
+          "optionsKn": ["ಕೆಂಪು ಕೋಟೆ", "ವಿಧಾನಸೌಧ", "ತಾಜ್ ಮಹಲ್"],
+          "correctIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "24",
+      "nameEn": "Keladi Chennamma",
+      "nameKn": "ಕೆಳದಿ ಚೆನ್ನಮ್ಮ",
+      "districtEn": "Shivamogga",
+      "districtKn": "ಶಿವಮೊಗ್ಗ",
+      "storyEn": [
+        "Keladi Chennamma was a very brave and courageous queen.",
+        "She gave shelter to a prince in danger and stood up to a mighty army.",
+        "She is a symbol of protection and fearlessness in our history."
+      ],
+      "storyKn": [
+        "ಕೆಳದಿ ಚೆನ್ನಮ್ಮ ಅತ್ಯಂತ ಶೌರ್ಯ ಮತ್ತು ಧೈರ್ಯದ ರಾಣಿಯಾಗಿದ್ದರು.",
+        "ಅಪಾಯದಲ್ಲಿದ್ದ ರಾಜಕುಮಾರನಿಗೆ ಆಶ್ರಯ ನೀಡಿ ದೊಡ್ಡ ಸೈನ್ಯದ ವಿರುದ್ಧ ಎದೆಗುಂದದೆ ನಿಂತರು.",
+        "ಅವರು ನಮ್ಮ ಇತಿಹಾಸದಲ್ಲಿ ರಕ್ಷಣೆ ಮತ್ತು ನಿರ್ಭಯತೆಯ ಸಂಕೇತವಾಗಿದ್ದಾರೆ."
+      ],
+      "imageResName": "keladi_chennamma",
+      "statueLocation": "Keladi, Shivamogga",
+      "quiz": [
+        {
+          "questionEn": "What did Keladi Chennamma provide to the prince?",
+          "questionKn": "ಕೆಳದಿ ಚೆನ್ನಮ್ಮ ರಾಜಕುಮಾರನಿಗೆ ಏನನ್ನು ನೀಡಿದರು?",
+          "optionsEn": ["Food only", "Shelter and Protection", "A Map"],
+          "optionsKn": ["ಕೇವಲ ಆಹಾರ", "ಆಶ್ರಯ ಮತ್ತು ರಕ್ಷಣೆ", "ಒಂದು ನಕ್ಷೆ"],
+          "correctIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "25",
+      "nameEn": "Gubbi Veeranna",
+      "nameKn": "ಗುಬ್ಬಿ ವೀರಣ್ಣ",
+      "districtEn": "Tumakuru",
+      "districtKn": "ತುಮಕೂರು",
+      "storyEn": [
+        "Gubbi Veeranna was a legendary figure in the world of theater.",
+        "He used plays to tell stories of history, culture, and bravery.",
+        "He brought joy and knowledge to many people through his art."
+      ],
+      "storyKn": [
+        "ಗುಬ್ಬಿ ವೀರಣ್ಣ ರಂಗಭೂಮಿ ಪ್ರಪಂಚದ ಒಬ್ಬ ದಂತಕಥೆ.",
+        "ಅವರು ಇತಿಹಾಸ, ಸಂಸ್ಕೃತಿ ಮತ್ತು ಶೌರ್ಯದ ಕಥೆಗಳನ್ನು ಹೇಳಲು ನಾಟಕಗಳನ್ನು ಬಳಸಿದರು.",
+        "ಅವರು ತಮ್ಮ ಕಲೆಯ ಮೂಲಕ ಅನೇಕ ಜನರಿಗೆ ಸಂತೋಷ ಮತ್ತು ಜ್ಞಾನವನ್ನು ನೀಡಿದರು."
+      ],
+      "imageResName": "gubbi_veeranna",
+      "statueLocation": "Gubbi, Tumakuru",
+      "quiz": [
+        {
+          "questionEn": "What was Gubbi Veeranna famous for?",
+          "questionKn": "ಗುಬ್ಬಿ ವೀರಣ್ಣ ಯಾವುದಕ್ಕೆ ಪ್ರಸಿದ್ಧರಾಗಿದ್ದರು?",
+          "optionsEn": ["Sports", "Theater and Plays", "Space Travel"],
+          "optionsKn": ["ಕ್ರೀಡೆ", "ರಂಗಭೂಮಿ ಮತ್ತು ನಾಟಕಗಳು", "ಬಾಹ್ಯಾಕಾಶ ಪ್ರಯಾಣ"],
+          "correctIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "26",
+      "nameEn": "Shesha Sherigar",
+      "nameKn": "ಶೇಷ ಶೇರಿಗಾರ್",
+      "districtEn": "Udupi",
+      "districtKn": "ಉಡುಪಿ",
+      "storyEn": [
+        "Shesha Sherigar was a daring young hero from Udupi.",
+        "He once climbed a very tall pillar to hoist the Indian flag at night.",
+        "His act showed that bravery can shine even in the darkest times."
+      ],
+      "storyKn": [
+        "ಶೇಷ ಶೇರಿಗಾರ್ ಉಡುಪಿಯ ಒಬ್ಬ ಸಾಹಸಿ ಯುವ ವೀರ.",
+        "ಅವರು ಒಮ್ಮೆ ರಾತ್ರಿಯ ವೇಳೆಯಲ್ಲಿ ಭಾರತದ ಧ್ವಜವನ್ನು ಹಾರಿಸಲು ಎತ್ತರದ ಸ್ತಂಭವನ್ನು ಏರಿದ್ದರು.",
+        "ಅವರ ಈ ಕೃತ್ಯವು ಕತ್ತಲೆಯ ಸಮಯದಲ್ಲೂ ಶೌರ್ಯವು ಬೆಳಗಬಲ್ಲದು ಎಂದು ತೋರಿಸಿಕೊಟ್ಟಿತು."
+      ],
+      "imageResName": "shesha_sherigar",
+      "statueLocation": "Udupi Town Square",
+      "quiz": [
+        {
+          "questionEn": "What did Shesha Sherigar hoist on the pillar?",
+          "questionKn": "ಶೇಷ ಶೇರಿಗಾರ್ ಸ್ತಂಭದ ಮೇಲೆ ಏನನ್ನು ಹಾರಿಸಿದರು?",
+          "optionsEn": ["A Lantern", "The Indian Flag", "A Bell"],
+          "optionsKn": ["ಒಂದು ಕಂದೀಲು", "ಭಾರತದ ಧ್ವಜ", "ಒಂದು ಗಂಟೆ"],
+          "correctIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "27",
+      "nameEn": "Chouda Nayak",
+      "nameKn": "ಚೌಡ ನಾಯಕ",
+      "districtEn": "Uttara Kannada",
+      "districtKn": "ಉತ್ತರ ಕನ್ನಡ",
+      "storyEn": [
+        "Chouda Nayak was a brave leader of farmers in Uttara Kannada.",
+        "He stood up against unfair taxes to protect his people.",
+        "He showed that unity is the greatest strength of the people."
+      ],
+      "storyKn": [
+        "ಚೌಡ ನಾಯಕ ಉತ್ತರ ಕನ್ನಡದ ರೈತರ ಶೌರ್ಯದ ನಾಯಕ.",
+        "ತನ್ನ ಜನರನ್ನು ರಕ್ಷಿಸಲು ಅವರು ಅನ್ಯಾಯದ ತೆರಿಗೆಗಳ ವಿರುದ್ಧ ಧ್ವನಿ ಎತ್ತಿದರು.",
+        "ಜನರ ದೊಡ್ಡ ಶಕ್ತಿ ಎಂದರೆ ಒಗ್ಗಟ್ಟು ಎಂದು ಅವರು ತೋರಿಸಿಕೊಟ್ಟರು."
+      ],
+      "imageResName": "chouda_nayak",
+      "statueLocation": "Ankola, Uttara Kannada",
+      "quiz": [
+        {
+          "questionEn": "Who did Chouda Nayak lead?",
+          "questionKn": "ಚೌಡ ನಾಯಕ ಯಾರನ್ನು ಮುನ್ನಡೆಸಿದರು?",
+          "optionsEn": ["Sailors", "Farmers", "Merchants"],
+          "optionsKn": ["ನಾವಿಕರು", "ರೈತರು", "ವ್ಯಾಪಾರಿಗಳು"],
+          "correctIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "28",
+      "nameEn": "Krishnadevaraya",
+      "nameKn": "ಕೃಷ್ಣದೇವರಾಯ",
+      "districtEn": "Vijayanagara",
+      "districtKn": "ವಿಜಯನಗರ",
+      "storyEn": [
+        "Krishnadevaraya was the greatest emperor of the Vijayanagara Empire.",
+        "He was a mighty warrior and also a great lover of art and poetry.",
+        "He built many beautiful temples and encouraged many storytellers."
+      ],
+      "storyKn": [
+        "ಕೃಷ್ಣದೇವರಾಯ ವಿಜಯನಗರ ಸಾಮ್ರಾಜ್ಯದ ಅತ್ಯಂತ ಶ್ರೇಷ್ಠ ಚಕ್ರವರ್ತಿ.",
+        "ಅವರು ಪರಾಕ್ರಮಿ ಯೋಧ ಮತ್ತು ಕಲೆ ಹಾಗೂ ಸಾಹಿತ್ಯದ ದೊಡ್ಡ ಪ್ರೇಮಿಯಾಗಿದ್ದರು.",
+        "ಅವರು ಅನೇಕ ಸುಂದರ ದೇವಾಲಯಗಳನ್ನು ನಿರ್ಮಿಸಿದರು ಮತ್ತು ಅನೇಕ ಕಥೆಗಾರರನ್ನು ಪ್ರೋತ್ಸಾಹಿಸಿದರು."
+      ],
+      "imageResName": "krishnadevaraya",
+      "statueLocation": "Hampi, Vijayanagara",
+      "quiz": [
+        {
+          "questionEn": "Which empire did Krishnadevaraya rule?",
+          "questionKn": "ಕೃಷ್ಣದೇವರಾಯ ಯಾವ ಸಾಮ್ರಾಜ್ಯವನ್ನು ಆಳಿದರು?",
+          "optionsEn": ["Mughal", "Vijayanagara", "British"],
+          "optionsKn": ["ಮೊಘಲ್", "ವಿಜಯನಗರ", "ಬ್ರಿಟಿಷ್"],
+          "correctIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "29",
+      "nameEn": "Rani Chandrabibi",
+      "nameKn": "ರಾಣಿ ಚಾಂದ್ ಬೀಬಿ",
+      "districtEn": "Vijayapura",
+      "districtKn": "ವಿಜಯಪುರ",
+      "storyEn": [
+        "Rani Chandrabibi was a fearless queen who defended Vijayapura.",
+        "She stood on the fort walls with a sword to protect her city.",
+        "She was known for her wisdom and bravery in difficult times."
+      ],
+      "storyKn": [
+        "ರಾಣಿ ಚಾಂದ್ ಬೀಬಿ ವಿಜಯಪುರವನ್ನು ರಕ್ಷಿಸಿದ ಭಯವಿಲ್ಲದ ರಾಣಿ.",
+        "ತನ್ನ ನಗರವನ್ನು ರಕ್ಷಿಸಲು ಅವರು ಕೋಟೆಯ ಮೇಲೆ ಖಡ್ಗ ಹಿಡಿದು ನಿಂತರು.",
+        "ಕಷ್ಟದ ಸಮಯದಲ್ಲಿ ಅವರ ಬುದ್ಧಿವಂತಿಕೆ ಮತ್ತು ಶೌರ್ಯಕ್ಕಾಗಿ ಅವರು ಪ್ರಸಿದ್ಧರಾಗಿದ್ದರು."
+      ],
+      "imageResName": "chandrabibi",
+      "statueLocation": "Gol Gumbaz Area, Vijayapura",
+      "quiz": [
+        {
+          "questionEn": "Which city did Rani Chandrabibi defend?",
+          "questionKn": "ರಾಣಿ ಚಾಂದ್ ಬೀಬಿ ಯಾವ ನಗರವನ್ನು ರಕ್ಷಿಸಿದರು?",
+          "optionsEn": ["Mysore", "Vijayapura", "Dharwad"],
+          "optionsKn": ["ಮೈಸೂರು", "ವಿಜಯಪುರ", "ಧಾರವಾಡ"],
+          "correctIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "30",
+      "nameEn": "Raja Venkatappa Nayaka IV",
+      "nameKn": "ನಾಲ್ಕನೇ ರಾಜಾ ವೆಂಕಟಪ್ಪ ನಾಯಕ",
+      "districtEn": "Yadgir",
+      "districtKn": "ಯಾದಗಿರಿ",
+      "storyEn": [
+        "Raja Venkatappa Nayaka was the brave king of Shorapur in Yadgir.",
+        "He refused to bow down to unfair rules and fought for his people's honor.",
+        "He is remembered as a hero who never gave up his freedom."
+      ],
+      "storyKn": [
+        "ರಾಜಾ ವೆಂಕಟಪ್ಪ ನಾಯಕ ಯಾದಗಿರಿಯ ಸುರಪುರದ ವೀರ ರಾಜ.",
+        "ಅವರು ಅನ್ಯಾಯದ ನಿಯಮಗಳಿಗೆ ತಲೆಬಾಗಲು ನಿರಾಕರಿಸಿದರು ಮತ್ತು ಜನರ ಗೌರವಕ್ಕಾಗಿ ಹೋರಾಡಿದರು.",
+        "ತಮ್ಮ ಸ್ವಾತಂತ್ರ್ಯವನ್ನು ಎಂದಿಗೂ ಬಿಟ್ಟುಕೊಡದ ವೀರ ಎಂದು ಅವರನ್ನು ನೆನಪಿಸಿಕೊಳ್ಳಲಾಗುತ್ತದೆ."
+      ],
+      "imageResName": "venkatappa_nayaka",
+      "statueLocation": "Surapura Fort, Yadgir",
+      "quiz": [
+        {
+          "questionEn": "Which kingdom did Raja Venkatappa Nayaka rule?",
+          "questionKn": "ರಾಜಾ ವೆಂಕಟಪ್ಪ ನಾಯಕ ಯಾವ ರಾಜ್ಯವನ್ನು ಆಳಿದರು?",
+          "optionsEn": ["Mysore", "Shorapur", "Kittur"],
+          "optionsKn": ["ಮೈಸೂರು", "ಸುರಪುರ", "ಕಿತ್ತೂರು"],
+          "correctIndex": 1
+        }
+      ]
+    },
+    {
+        "id": "31",
+        "nameEn": "Magadi Kempegowda",
+        "nameKn": "ಮಾಗಡಿ ಕೆಂಪೇಗೌಡ",
+        "districtEn": "Bengaluru Rural",
+        "districtKn": "ಬೆಂಗಳೂರು ಗ್ರಾಮಾಂತರ",
+        "storyEn": [
+          "Magadi Kempegowda continued the legacy of the Bengaluru founders.",
+          "He built many strong forts and beautiful temples in the rural areas.",
+          "He was a leader who cared deeply for the growth of his region."
+        ],
+        "storyKn": [
+          "ಮಾಗಡಿ ಕೆಂಪೇಗೌಡರು ಬೆಂಗಳೂರಿನ ಸ್ಥಾಪಕರ ಪರಂಪರೆಯನ್ನು ಮುಂದುವರಿಸಿದರು.",
+          "ಅವರು ಗ್ರಾಮೀಣ ಪ್ರದೇಶಗಳಲ್ಲಿ ಅನೇಕ ಬಲಿಷ್ಠ ಕೋಟೆಗಳನ್ನು ಮತ್ತು ಸುಂದರ ದೇವಾಲಯಗಳನ್ನು ನಿರ್ಮಿಸಿದರು.",
+          "ಅವರು ತಮ್ಮ ಪ್ರದೇಶದ ಬೆಳವಣಿಗೆಯ ಬಗ್ಗೆ ಅಪಾರ ಕಾಳಜಿ ಹೊಂದಿದ್ದ ನಾಯಕರಾಗಿದ್ದರು."
+        ],
+        "imageResName": "magadi_kempe",
+        "statueLocation": "Magadi Fort, Bengaluru Rural",
+        "quiz": [
+          {
+            "questionEn": "What did Magadi Kempegowda build in rural areas?",
+            "questionKn": "ಮಾಗಡಿ ಕೆಂಪೇಗೌಡರು ಗ್ರಾಮೀಣ ಪ್ರದೇಶಗಳಲ್ಲಿ ಏನನ್ನು ನಿರ್ಮಿಸಿದರು?",
+            "optionsEn": ["Modern Schools", "Forts and Temples", "Huge Bridges"],
+            "optionsKn": ["ಆಧುನಿಕ ಶಾಲೆಗಳು", "ಕೋಟೆಗಳು ಮತ್ತು ದೇವಾಲಯಗಳು", "ಬೃಹತ್ ಸೇತುವೆಗಳು"],
+            "correctIndex": 1
+          }
+        ]
+      }
   ]
 }
