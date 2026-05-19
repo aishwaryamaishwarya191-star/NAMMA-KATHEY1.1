@@ -1,0 +1,60 @@
+{
+  "heroes": [
+    {
+      "id": "1",
+      "nameEn": "Sangolli Rayanna",
+      "nameKn": "ಸಂಗೊಳ್ಳಿ ರಾಯಣ್ಣ",
+      "districtEn": "Belagavi",
+      "districtKn": "ಬೆಳಗಾವಿ",
+      "storyEn": [
+        "Sangolli Rayanna was a prominent warrior and freedom fighter from Karnataka.",
+        "He was the army chief of the Kingdom of Kittur ruled at the time by Rani Chennamma.",
+        "He fought the British East India Company until his death."
+      ],
+      "storyKn": [
+        "ಸಂಗೊಳ್ಳಿ ರಾಯಣ್ಣ ಕರ್ನಾಟಕದ ಪ್ರಮುಖ ಯೋಧ ಮತ್ತು ಸ್ವಾತಂತ್ರ್ಯ ಹೋರಾಟಗಾರರಾಗಿದ್ದರು.",
+        "ಅವರು ಅಂದಿನ ರಾಣಿ ಚೆನ್ನಮ್ಮ ಆಳುತ್ತಿದ್ದ ಕಿತ್ತೂರು ಸಂಸ್ಥಾನದ ಸೈನ್ಯದ ಮುಖ್ಯಸ್ಥರಾಗಿದ್ದರು.",
+        "ಅವರು ತಮ್ಮ ಸಾವಿನವರೆಗೂ ಬ್ರಿಟಿಷ್ ಈಸ್ಟ್ ಇಂಡಿಯಾ ಕಂಪನಿಯ ವಿರುದ್ಧ ಹೋರಾಡಿದರು."
+      ],
+      "imageResName": "rayanna",
+      "statueLocation": "Nandagad, Belagavi",
+      "quiz": [
+        {
+          "questionEn": "Which kingdom did Sangolli Rayanna serve?",
+          "questionKn": "ಸಂಗೊಳ್ಳಿ ರಾಯಣ್ಣ ಯಾವ ಸಂಸ್ಥಾನದಲ್ಲಿ ಸೇವೆ ಸಲ್ಲಿಸಿದರು?",
+          "optionsEn": ["Mysore", "Kittur", "Keladi"],
+          "optionsKn": ["ಮೈಸೂರು", "ಕಿತ್ತೂರು", "ಕೆಳದಿ"],
+          "correctIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "nameEn": "Onake Obavva",
+      "nameKn": "ಓಬವ್ವ",
+      "districtEn": "Chitradurga",
+      "districtKn": "ಚಿತ್ರದುರ್ಗ",
+      "storyEn": [
+        "Onake Obavva was a brave woman who fought the forces of Hyder Ali single-handedly.",
+        "She used a pestle (Onake) to kill the enemy soldiers who were trying to sneak into the Chitradurga Fort.",
+        "Her bravery is celebrated as a symbol of female courage in Karnataka."
+      ],
+      "storyKn": [
+        "ಓಬವ್ವ ಹೈದರ್ ಅಲಿಯ ಸೈನ್ಯದ ವಿರುದ್ಧ ಏಕಾಂಗಿಯಾಗಿ ಹೋರಾಡಿದ ವೀರ ಮಹಿಳೆ.",
+        "ಚಿತ್ರದುರ್ಗದ ಕೋಟೆಯೊಳಗೆ ನುಸುಳಲು ಯತ್ನಿಸುತ್ತಿದ್ದ ಶತ್ರು ಸೈನಿಕರನ್ನು ಕೊಲ್ಲಲು ಅವರು ಒನಕೆಯನ್ನು ಬಳಸಿದರು.",
+        "ಅವರ ಶೌರ್ಯವನ್ನು ಕರ್ನಾಟಕದಲ್ಲಿ ಸ್ತ್ರೀ ಧೈರ್ಯದ ಸಂಕೇತವಾಗಿ ಆಚರಿಸಲಾಗುತ್ತದೆ."
+      ],
+      "imageResName": "obavva",
+      "statueLocation": "Chitradurga Fort Entrance",
+      "quiz": [
+        {
+          "questionEn": "What weapon did Obavva use to fight?",
+          "questionKn": "ಓಬವ್ವ ಹೋರಾಡಲು ಯಾವ ಆಯುಧವನ್ನು ಬಳಸಿದರು?",
+          "optionsEn": ["Sword", "Spear", "Pestle (Onake)"],
+          "optionsKn": ["ಖಡ್ಗ", "ಈಟಿ", "ಒನಕೆ"],
+          "correctIndex": 2
+        }
+      ]
+    }
+  ]
+}
